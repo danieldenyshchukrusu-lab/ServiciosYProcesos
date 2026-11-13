@@ -1,6 +1,6 @@
 package ProgramacionMultiHiloUD2.Actividades.actividad2_2;
 
-public class ClaseTAC extends Thread {
+public class ClaseTAC implements Runnable {
     public void run() {
         while(true) { //Esto es un bucle infinito
             System.out.println("TAC");
@@ -12,7 +12,5 @@ public class ClaseTAC extends Thread {
         }
 
     }
-
-
 
 }
