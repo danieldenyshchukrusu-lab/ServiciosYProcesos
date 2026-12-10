@@ -29,9 +29,6 @@ public class SumarNumerosFichero {
 
             while ((linea = br.readLine()) != null) {
                 System.out.println(linea);
-
-                //Tengo que pedir que lea de una linea a otra linea, hazlo mañana, hoy estas muy cansado.
-
             }
 
         }
